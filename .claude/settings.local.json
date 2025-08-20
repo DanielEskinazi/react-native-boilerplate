@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npx husky:*)",
+      "Bash(mkdir:*)",
+      "Bash(npm test)"
+    ],
+    "deny": []
+  }
+}

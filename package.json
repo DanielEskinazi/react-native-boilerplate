@@ -1,0 +1,76 @@
+{
+  "name": "react-native-boilerplate",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "lint": "eslint . --ext .ts,.tsx,.js,.jsx",
+    "lint:fix": "eslint . --ext .ts,.tsx,.js,.jsx --fix",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\"",
+    "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,json,md}\"",
+    "typecheck": "tsc --noEmit",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "prepare": "husky"
+  },
+  "dependencies": {
+    "@expo/vector-icons": "^14.1.0",
+    "@gluestack-ui/themed": "^1.1.73",
+    "@shopify/react-native-skia": "^2.2.3",
+    "@tanstack/react-query": "^5.85.5",
+    "expo": "~53.0.20",
+    "expo-constants": "^17.1.7",
+    "expo-font": "^13.3.2",
+    "expo-haptics": "^14.1.4",
+    "expo-linking": "^7.1.7",
+    "expo-local-authentication": "^16.0.5",
+    "expo-router": "^5.1.4",
+    "expo-secure-store": "^14.2.3",
+    "expo-splash-screen": "^0.30.10",
+    "expo-status-bar": "~2.2.3",
+    "lottie-react-native": "^7.3.2",
+    "nativewind": "^4.1.23",
+    "react": "19.0.0",
+    "react-native": "0.79.5",
+    "react-native-gesture-handler": "^2.28.0",
+    "react-native-mmkv": "^3.3.0",
+    "react-native-reanimated": "^4.0.2",
+    "react-native-safe-area-context": "^5.6.1",
+    "react-native-screens": "^4.14.1",
+    "react-native-svg": "^15.12.1",
+    "tailwindcss": "^4.1.12",
+    "zustand": "^5.0.8"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@testing-library/jest-native": "^5.4.3",
+    "@testing-library/react-native": "^13.3.0",
+    "@types/react": "~19.0.10",
+    "@typescript-eslint/eslint-plugin": "^8.40.0",
+    "@typescript-eslint/parser": "^8.40.0",
+    "babel-plugin-module-resolver": "^5.0.2",
+    "eslint": "^9.33.0",
+    "eslint-config-expo": "^9.2.0",
+    "husky": "^9.1.7",
+    "jest": "^30.0.5",
+    "jest-expo": "^53.0.9",
+    "lint-staged": "^16.1.5",
+    "prettier": "^3.6.2",
+    "react-native-svg-transformer": "^1.5.1",
+    "typescript": "~5.8.3"
+  },
+  "private": true,
+  "lint-staged": {
+    "*.{ts,tsx,js,jsx}": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.{json,md}": [
+      "prettier --write"
+    ]
+  }
+}
